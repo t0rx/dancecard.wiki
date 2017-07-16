@@ -1,6 +1,3 @@
-Running the algorithm
-=====================
-
 The simplest way is to download the source and run `./dancecard.py`. Alternatively, you can run as a Docker image with `docker run -it --rm t0rx/dancecard` (or `docker run -it --rm t0rx/rpi-dancecard` if you're on a Raspberry Pi).
 
 The scenario to be calculated is controlled through a few command-line arguments:
