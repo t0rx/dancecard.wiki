@@ -3,7 +3,10 @@ Dancecard currently supports a very basic form of distributing the calculations:
 * MQTT is used for coordination.
 * Workers can only run one scenario at a time, but this can be stopped mid-execution.
 * Starting and stopping runs can be performed with the "start" and "stop" sub-commands of dancecard.py.
-* Workers are assigned a pseudo-unique ID beginning with "N-".
+* Workers are assigned a pseudo-unique ID beginning with "N-" to identify them in MQTT.
+
+It is completely possible (and probably desirable) to have different workers employing different strategies or with different parameters.  In the current form, this will mean that the best strategy/compute power will produce the leading solutions, but when nodes can cross-breed then this should provide some interesting genetic input that should make the total more powerful than any individual node (in theory).
+
 
 MQTT topic structure
 --------------------
