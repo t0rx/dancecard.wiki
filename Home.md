@@ -17,3 +17,4 @@ Other wiki pages
 * [How to run the algorithm](Running-the-algorithm).
 * [Supported strategies](Supported-strategies).
 * Details on [distributing the computation](Distributing-computation).
+* [Future development](Future-development)
