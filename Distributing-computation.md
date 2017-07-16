@@ -21,3 +21,11 @@ The structure underneath the root topic is:
       * stats: running stats about the number of iterations, mean and standard deviation of the current population scores.
 
 A note on QOS - messages are mainly published with QOS1, which means they will persist after the worker dies.  Over time, these will add up so we may need to find a mechanism to clean them up.
+
+
+TODO
+----
+
+* Status command to show what's going on across all the worker nodes.
+* Ability for nodes to export their top candidates and import from other nodes on a regular basis.
+* Clean-up of old nodes.
