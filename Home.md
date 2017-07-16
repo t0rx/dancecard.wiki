@@ -14,4 +14,5 @@ This is an algorithm to solve the "driving trip" problem:
 
 Other wiki pages
 ----------------
+* [How to run the algorithm](Running-the-algorithm).
 * Details on [distributing the computation](Distributing-computation).
